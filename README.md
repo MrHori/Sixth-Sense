@@ -1,4 +1,4 @@
-﻿# Sixth Sense
+# Sixth Sense
 
 A BepInEx mod for **Biofactory** that turns the whole map dark. The only light comes from your buildings and the starting Flesh Tile zone.
 
@@ -27,6 +27,16 @@ The mod only changes rendering and adds the starting zone. It does not modify ga
 
 - **Biofactory** (Steam Playtest). Tested on **v0.0.53**, Unity 6.1, Mono.
 - **BepInEx 5.4.23.x (x64)**.
+
+## Before installing
+
+Back up your saves before installing the mod. Sixth Sense does not modify save files, but a backup is always a good idea.
+
+Saves are stored in:
+
+```
+%USERPROFILE%\AppData\LocalLow\Bioreactor Studios\Biofactory\saves
+```
 
 ## Installation
 

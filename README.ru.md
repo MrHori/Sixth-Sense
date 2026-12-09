@@ -28,6 +28,16 @@
 - **Biofactory** (Steam Playtest). Проверено на **v0.0.53**, Unity 6.1, Mono.
 - **BepInEx 5.4.23.x (x64)**.
 
+## Перед установкой
+
+Сделай резервную копию сейвов перед установкой мода. Sixth Sense не изменяет файлы сохранений, но бекап никогда не помешает.
+
+Сейвы лежат в:
+
+```
+%USERPROFILE%\AppData\LocalLow\Bioreactor Studios\Biofactory\saves
+```
+
 ## Установка
 
 ### Скрипт одной строкой
